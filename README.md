@@ -41,7 +41,7 @@ I'm a passionate developer with a strong interest in software development, open-
 
 -->
 ## GitHub Stats
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=tiwarinaman&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=AK1715&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 
 ## Connect with Me
